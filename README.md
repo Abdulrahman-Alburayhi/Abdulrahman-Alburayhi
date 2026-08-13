@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Abdulrahman 👋
 
-<!--
-**Abdulrahman-Alburayhi/Abdulrahman-Alburayhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🐍 I'm currently learning Python and improving my programming skills.
 
-Here are some ideas to get you started:
+💻 I enjoy building projects and practicing problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 My goal is to keep learning, build real projects, and improve step by step.
+
+## 🛠️ Currently Learning
+
+- Python
+- Programming Fundamentals
+- Problem Solving
+
+## 📂 Projects
+
+I'm currently building small projects to practice what I learn and improve my skills.
+
+## 📈 My Learning Journey
+
+I'm still at the beginning of my programming journey, but I'm consistently learning and building projects to grow my skills.
+
+---
+
+⭐ Thanks for visiting my profile!
